@@ -1,0 +1,6 @@
+{
+  "name": "STT Lokal",
+  "description": "Test offline on-device speech-to-text recognition with live partial transcripts, language model downloads, and end-of-speech latency timing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
